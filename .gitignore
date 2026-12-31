@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+
+# Erlang
+*.beam
+erl_crash.dump
+
+# Haskell
+*.hi
+*.o
+*.exe
+Haskell/MastermindAverage
